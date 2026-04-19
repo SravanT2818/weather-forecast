@@ -1,0 +1,35 @@
+
+body{
+    
+    height: 100vh;
+}
+body{
+    background-image: url(https://wallup.net/wp-content/uploads/2019/09/838911-storm-weather-rain-sky-clouds-nature-landscape-748x501.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+
+    width: 200px;
+    padding: 20px;
+    background-color: rgba(63, 151, 219, 0.749);
+    color: white;
+    
+    border-radius: 10px;
+
+
+}
+h1{
+    text-align: center;
+}
+button {
+  display: block;
+  margin: 10px auto 0 auto; /* 10px top margin, 'auto' centers it left/right */
+}
+input{
+    display: block;
+  margin: 10px auto 0 auto;
+}
